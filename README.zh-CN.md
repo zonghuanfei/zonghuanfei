@@ -1,0 +1,32 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zonghuanfei/zonghuanfei/main/assets/profile-dark.svg">
+  <img src="https://raw.githubusercontent.com/zonghuanfei/zonghuanfei/main/assets/profile-light.svg" alt="Huanfei Zong · 宗焕斐 | Shanghai Jiao Tong University | Artificial intelligence and efficient LLM inference" width="100%">
+</picture>
+
+<p align="right"><a href="https://github.com/zonghuanfei">English</a></p>
+
+我是**宗焕斐**，目前在**上海交通大学机械与动力工程学院**攻读专业硕士学位，师从[刘成良教授](https://me.sjtu.edu.cn/teacher_directory1/liuchengliang)。本科就读于[华中科技大学机械科学与工程学院](https://mse.hust.edu.cn/)。
+
+我的研究方向是人工智能，主要关注大语言模型的推理效率。**当模型从同一段提示出发，尝试多种续写时，这些分支之间有多少计算可以共享？** 围绕这个问题，我在研究投机解码、束搜索和循环状态压缩。
+
+## 研究工作
+
+**[多候选投机解码的条件路径分配](https://github.com/zonghuanfei/dual-draft-exchange)**<br>
+两个验证器在第一步的命中率完全相同，第二步却可能出现差距。我研究分配给每条分支的概率如何影响下一步的命中机会。<br>
+[中文预印本](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/paper/PI-zh.pdf) · [英文预印本](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/paper/PI-en.pdf) · [三词元算例](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/examples/three_tokens.py)
+
+**[循环模型束搜索中的检查点共享与前缀配对](https://github.com/zonghuanfei/beam-state-sharing)**<br>
+两条候选路径有共同的历史时，可以只加载一次检查点，共同前缀也只需重算一次。实验进一步检验这些节省能在多大程度上缩短实际解码时间。<br>
+[中文稿](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/manuscript.zh.md) · [英文论文](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/paper.pdf) · [实验设置](https://github.com/zonghuanfei/beam-state-sharing/blob/main/PROTOCOL.md)
+
+## 其他项目
+
+| 项目 | 研究问题 |
+| --- | --- |
+| [跨候选状态存储](https://github.com/zonghuanfei/cross-candidate-checkpoint) | 怎样把多条暂停的候选路径一起压缩，同时保留单独恢复任意一条的能力？ |
+| [DigitLUT](https://github.com/zonghuanfei/digitlut-lm-head) | 能否先用紧凑的查找表筛选词表，再用原始权重对少量候选词元精确打分？ |
+| [证据与讨论路由 EDR](https://github.com/zonghuanfei/EDR) | 当多个智能体意见不一致时，怎样在搜集证据与继续讨论之间分配计算预算？ |
+
+## 数学与笔记
+
+[推理中的数学问题](https://github.com/zonghuanfei/inference-math)收录调度与缓存问题的推导、Python 实现和独立验证。[数学研究笔记](https://github.com/zonghuanfei/math-notes)记录我整理的局部结果、计算过程和仍待解决的问题。
