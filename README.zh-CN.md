@@ -21,7 +21,7 @@
 
 **[面向多候选生成的循环状态联合压缩与恢复](https://github.com/zonghuanfei/cross-candidate-checkpoint)**<br>
 模型一次暂停了多条候选路径，如果只想继续其中一条，还要把所有路径都恢复吗？Cross 让各条路径在状态矩阵的同一位置共用量化刻度，分别保存编码，因此可以单独恢复任意一条路径。<br>
-[中文说明](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/docs/codec.zh-CN.md) · [英文说明](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/docs/codec.md) · [单路恢复示例](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/example.py)
+[中文稿（PDF）](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/paper/Cross_%E4%B8%AD%E6%96%87%E8%AE%BA%E6%96%87.pdf) · [英文论文（PDF）](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/paper/Cross_English_Manuscript.pdf) · [单路恢复示例](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/example.py)
 
 ## 其他项目
 

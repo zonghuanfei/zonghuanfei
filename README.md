@@ -21,7 +21,7 @@ When two beams share a history, they can load one checkpoint and replay their co
 
 **[Joint Compression and Restoration of Recurrent States for Multi-Candidate Generation](https://github.com/zonghuanfei/cross-candidate-checkpoint)**<br>
 A decoder may pause many candidates but resume only one. At each position in the state matrix, Cross uses one scale for all candidates and stores a separate code for each. This lets the decoder restore a single candidate.<br>
-[Method](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/docs/codec.md) · [中文说明](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/docs/codec.zh-CN.md) · [Selective restore example](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/example.py)
+[English paper (PDF)](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/paper/Cross_English_Manuscript.pdf) · [中文稿（PDF）](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/paper/Cross_%E4%B8%AD%E6%96%87%E8%AE%BA%E6%96%87.pdf) · [Selective restore example](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/example.py)
 
 ## Other projects
 
