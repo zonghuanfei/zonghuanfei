@@ -15,9 +15,9 @@
 两个验证器在第一步的命中率完全相同，第二步却可能出现差距。我研究分配给每条分支的概率如何影响下一步的命中机会。<br>
 [中文预印本](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/paper/PI-zh.pdf) · [英文预印本](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/paper/PI-en.pdf) · [三词元算例](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/examples/three_tokens.py)
 
-**[循环模型束搜索中的检查点共享与前缀配对](https://github.com/zonghuanfei/beam-state-sharing)**<br>
+**[循环状态束搜索中的共享检查点与分层重放](https://github.com/zonghuanfei/beam-state-sharing)**<br>
 两条候选路径有共同的历史时，可以只加载一次检查点，共同前缀也只需重算一次。实验进一步检验这些节省能在多大程度上缩短实际解码时间。<br>
-[中文稿](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/manuscript.zh.md) · [英文论文](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/paper.pdf) · [实验设置](https://github.com/zonghuanfei/beam-state-sharing/blob/main/PROTOCOL.md)
+[中文稿（PDF）](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/beam-state-sharing.zh.pdf) · [英文论文](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/paper.pdf) · [实验设置](https://github.com/zonghuanfei/beam-state-sharing/blob/main/PROTOCOL.md)
 
 ## 其他项目
 

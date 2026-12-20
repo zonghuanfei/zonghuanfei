@@ -15,9 +15,9 @@ I work on efficient inference for large language models. **When a model explores
 Two verifiers can accept the first draft token equally often and still differ on the second. I study how the probability assigned to each branch affects the next step.<br>
 [English preprint](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/paper/PI-en.pdf) · [中文预印本](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/paper/PI-zh.pdf) · [Three-token example](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/examples/three_tokens.py)
 
-**[Shared Checkpoints and Prefix Pairing for Recurrent Beam Search](https://github.com/zonghuanfei/beam-state-sharing)**<br>
+**[Shared Checkpoints and Hierarchical Replay for Recurrent Beam Search](https://github.com/zonghuanfei/beam-state-sharing)**<br>
 When two beams share a history, they can load one checkpoint and replay their common prefix once. The experiments measure how much of that saving carries through to decoding time.<br>
-[Paper](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/paper.pdf) · [中文稿](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/manuscript.zh.md) · [Experimental protocol](https://github.com/zonghuanfei/beam-state-sharing/blob/main/PROTOCOL.md)
+[Paper](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/paper.pdf) · [中文稿（PDF）](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/beam-state-sharing.zh.pdf) · [Experimental protocol](https://github.com/zonghuanfei/beam-state-sharing/blob/main/PROTOCOL.md)
 
 ## Other projects
 
