@@ -19,11 +19,14 @@
 两条候选路径有共同的历史时，可以只加载一次检查点，共同前缀也只需重算一次。实验进一步检验这些节省能在多大程度上缩短实际解码时间。<br>
 [中文稿（PDF）](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/beam-state-sharing.zh.pdf) · [英文论文](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/paper.pdf) · [实验设置](https://github.com/zonghuanfei/beam-state-sharing/blob/main/PROTOCOL.md)
 
+**[面向多候选生成的循环状态联合压缩与恢复](https://github.com/zonghuanfei/cross-candidate-checkpoint)**<br>
+模型一次暂停了多条候选路径，如果只想继续其中一条，还要把所有路径都恢复吗？Cross 让各条路径在状态矩阵的同一位置共用量化刻度，分别保存编码，因此可以单独恢复任意一条路径。<br>
+[中文说明](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/docs/codec.zh-CN.md) · [英文说明](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/docs/codec.md) · [单路恢复示例](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/example.py)
+
 ## 其他项目
 
 | 项目 | 研究问题 |
 | --- | --- |
-| [跨候选状态存储](https://github.com/zonghuanfei/cross-candidate-checkpoint) | 怎样把多条暂停的候选路径一起压缩，同时保留单独恢复任意一条的能力？ |
 | [DigitLUT](https://github.com/zonghuanfei/digitlut-lm-head) | 能否先用紧凑的查找表筛选词表，再用原始权重对少量候选词元精确打分？ |
 | [证据与讨论路由 EDR](https://github.com/zonghuanfei/EDR) | 当多个智能体意见不一致时，怎样在搜集证据与继续讨论之间分配计算预算？ |
 

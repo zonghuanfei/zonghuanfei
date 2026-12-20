@@ -19,11 +19,14 @@ Two verifiers can accept the first draft token equally often and still differ on
 When two beams share a history, they can load one checkpoint and replay their common prefix once. The experiments measure how much of that saving carries through to decoding time.<br>
 [Paper](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/paper.pdf) · [中文稿（PDF）](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/beam-state-sharing.zh.pdf) · [Experimental protocol](https://github.com/zonghuanfei/beam-state-sharing/blob/main/PROTOCOL.md)
 
+**[Joint Compression and Restoration of Recurrent States for Multi-Candidate Generation](https://github.com/zonghuanfei/cross-candidate-checkpoint)**<br>
+A decoder may pause many candidates but resume only one. At each position in the state matrix, Cross uses one scale for all candidates and stores a separate code for each. This lets the decoder restore a single candidate.<br>
+[Method](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/docs/codec.md) · [中文说明](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/docs/codec.zh-CN.md) · [Selective restore example](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/example.py)
+
 ## Other projects
 
 | Project | Research question |
 | --- | --- |
-| [Cross-candidate checkpoints](https://github.com/zonghuanfei/cross-candidate-checkpoint) | How can we compress several paused candidates together and still restore just one? |
 | [DigitLUT](https://github.com/zonghuanfei/digitlut-lm-head) | Can a compact lookup table shortlist tokens before the model scores them with its original weights? |
 | [Evidence–Discussion Routing](https://github.com/zonghuanfei/EDR) | When agents disagree, how should they divide their effort between gathering evidence and discussing it? |
 
