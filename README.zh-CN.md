@@ -13,15 +13,15 @@
 
 **[多候选投机解码的条件路径分配](https://github.com/zonghuanfei/dual-draft-exchange)**<br>
 两个验证器在第一步的命中率完全相同，第二步却可能出现差距。我研究分配给每条分支的概率如何影响下一步的命中机会。<br>
-[中文预印本](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/paper/PI-zh.pdf) · [英文预印本](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/paper/PI-en.pdf) · [三词元算例](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/examples/three_tokens.py)
+[中文预印本](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/paper/PI-zh.pdf) · [英文预印本](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/paper/PI-en.pdf) · [DOI 10.5281/zenodo.25459999](https://doi.org/10.5281/zenodo.25459999) · [三词元算例](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/examples/three_tokens.py)
 
 **[循环状态束搜索中的共享检查点与分层重放](https://github.com/zonghuanfei/beam-state-sharing)**<br>
 两条候选路径有共同的历史时，可以只加载一次检查点，共同前缀也只需重算一次。实验进一步检验这些节省能在多大程度上缩短实际解码时间。<br>
-[中文稿（PDF）](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/beam-state-sharing.zh.pdf) · [英文论文](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/paper.pdf) · [实验设置](https://github.com/zonghuanfei/beam-state-sharing/blob/main/PROTOCOL.md)
+[中文稿（PDF）](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/beam-state-sharing.zh.pdf) · [英文论文](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/paper.pdf) · [DOI 10.5281/zenodo.25458953](https://doi.org/10.5281/zenodo.25458953) · [实验设置](https://github.com/zonghuanfei/beam-state-sharing/blob/main/PROTOCOL.md)
 
 **[面向多候选生成的循环状态联合压缩与恢复](https://github.com/zonghuanfei/cross-candidate-checkpoint)**<br>
 模型一次暂停了多条候选路径，如果只想继续其中一条，还要把所有路径都恢复吗？Cross 让各条路径在状态矩阵的同一位置共用量化刻度，分别保存编码，因此可以单独恢复任意一条路径。<br>
-[中文稿（PDF）](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/paper/Cross_%E4%B8%AD%E6%96%87%E8%AE%BA%E6%96%87.pdf) · [英文论文（PDF）](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/paper/Cross_English_Manuscript.pdf) · [单路恢复示例](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/example.py)
+[中文稿（PDF）](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/paper/Cross_%E4%B8%AD%E6%96%87%E8%AE%BA%E6%96%87.pdf) · [英文论文（PDF）](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/paper/Cross_English_Manuscript.pdf) · [DOI 10.5281/zenodo.25458955](https://doi.org/10.5281/zenodo.25458955) · [单路恢复示例](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/example.py)
 
 ## 其他项目
 

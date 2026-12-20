@@ -13,15 +13,15 @@ I work on efficient inference for large language models. **When a model explores
 
 **[Conditional Path Allocation for Multi-Draft Speculative Decoding](https://github.com/zonghuanfei/dual-draft-exchange)**<br>
 Two verifiers can accept the first draft token equally often and still differ on the second. I study how the probability assigned to each branch affects the next step.<br>
-[English preprint](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/paper/PI-en.pdf) · [中文预印本](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/paper/PI-zh.pdf) · [Three-token example](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/examples/three_tokens.py)
+[English preprint](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/paper/PI-en.pdf) · [中文预印本](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/paper/PI-zh.pdf) · [DOI 10.5281/zenodo.25459999](https://doi.org/10.5281/zenodo.25459999) · [Three-token example](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/examples/three_tokens.py)
 
 **[Shared Checkpoints and Hierarchical Replay for Recurrent Beam Search](https://github.com/zonghuanfei/beam-state-sharing)**<br>
 When two beams share a history, they can load one checkpoint and replay their common prefix once. The experiments measure how much of that saving carries through to decoding time.<br>
-[Paper](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/paper.pdf) · [中文稿（PDF）](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/beam-state-sharing.zh.pdf) · [Experimental protocol](https://github.com/zonghuanfei/beam-state-sharing/blob/main/PROTOCOL.md)
+[Paper](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/paper.pdf) · [中文稿（PDF）](https://github.com/zonghuanfei/beam-state-sharing/blob/main/paper/beam-state-sharing.zh.pdf) · [DOI 10.5281/zenodo.25458953](https://doi.org/10.5281/zenodo.25458953) · [Experimental protocol](https://github.com/zonghuanfei/beam-state-sharing/blob/main/PROTOCOL.md)
 
 **[Joint Compression and Restoration of Recurrent States for Multi-Candidate Generation](https://github.com/zonghuanfei/cross-candidate-checkpoint)**<br>
 A decoder may pause many candidates but resume only one. At each position in the state matrix, Cross uses one scale for all candidates and stores a separate code for each. This lets the decoder restore a single candidate.<br>
-[English paper (PDF)](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/paper/Cross_English_Manuscript.pdf) · [中文稿（PDF）](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/paper/Cross_%E4%B8%AD%E6%96%87%E8%AE%BA%E6%96%87.pdf) · [Selective restore example](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/example.py)
+[English paper (PDF)](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/paper/Cross_English_Manuscript.pdf) · [中文稿（PDF）](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/paper/Cross_%E4%B8%AD%E6%96%87%E8%AE%BA%E6%96%87.pdf) · [DOI 10.5281/zenodo.25458955](https://doi.org/10.5281/zenodo.25458955) · [Selective restore example](https://github.com/zonghuanfei/cross-candidate-checkpoint/blob/main/example.py)
 
 ## Other projects
 
