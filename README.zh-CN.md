@@ -11,9 +11,10 @@
 
 ## 研究工作
 
-**[多候选投机解码的条件路径分配](https://github.com/zonghuanfei/dual-draft-exchange)**<br>
+**多候选投机解码的条件路径分配**<br>
 两个验证器在第一步的命中率完全相同，第二步却可能出现差距。我研究分配给每条分支的概率如何影响下一步的命中机会。<br>
-[中文预印本](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/paper/PI-zh.pdf) · [英文预印本](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/paper/PI-en.pdf) · [DOI 10.5281/zenodo.25470467](https://doi.org/10.5281/zenodo.25470467) · [三词元算例](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/examples/three_tokens.py)
+2026 年 12 月 27 日 · 在后续每步只提出一个候选的共同链上，条件平均到达各深度的概率不低于区间抽样。再次分叉时，这一关系可能反转。在 8B、13B 和 14B 三组 Spec-Bench 实测中，PI 的解码吞吐量比 UniVer 高 0.85% 至 2.63%。<br>
+[中英文研究简报 · DOI 10.5281/zenodo.25662664](https://doi.org/10.5281/zenodo.25662664) · [早期预印本 v0.9.0 · DOI 10.5281/zenodo.25470467](https://doi.org/10.5281/zenodo.25470467)
 
 **[循环状态束搜索中的共享检查点与分层重放](https://github.com/zonghuanfei/beam-state-sharing)**<br>
 两条候选路径有共同的历史时，可以只加载一次检查点，共同前缀也只需重算一次。实验进一步检验这些节省能在多大程度上缩短实际解码时间。<br>

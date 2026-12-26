@@ -11,9 +11,10 @@ I work on efficient inference for large language models. **When a model explores
 
 ## Selected research
 
-**[Conditional Path Allocation for Multi-Draft Speculative Decoding](https://github.com/zonghuanfei/dual-draft-exchange)**<br>
+**Conditional Path Allocation for Multi-Draft Speculative Decoding**<br>
 Two verifiers can accept the first draft token equally often and still differ on the second. I study how the probability assigned to each branch affects the next step.<br>
-[English preprint](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/paper/PI-en.pdf) · [中文预印本](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/paper/PI-zh.pdf) · [DOI 10.5281/zenodo.25470467](https://doi.org/10.5281/zenodo.25470467) · [Three-token example](https://github.com/zonghuanfei/dual-draft-exchange/blob/main/examples/three_tokens.py)
+27 Dec 2026 · On shared single-proposal chains, conditional averaging reaches each depth at least as often as interval sampling. A second branching level can reverse that ordering. Across three Spec-Bench comparisons with 8B, 13B and 14B targets, PI improved decode throughput over UniVer by 0.85% to 2.63%.<br>
+[Research note (EN / 中文) · DOI 10.5281/zenodo.25662664](https://doi.org/10.5281/zenodo.25662664) · [Earlier preprint v0.9.0 · DOI 10.5281/zenodo.25470467](https://doi.org/10.5281/zenodo.25470467)
 
 **[Shared Checkpoints and Hierarchical Replay for Recurrent Beam Search](https://github.com/zonghuanfei/beam-state-sharing)**<br>
 When two beams share a history, they can load one checkpoint and replay their common prefix once. The experiments measure how much of that saving carries through to decoding time.<br>
