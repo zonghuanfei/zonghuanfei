@@ -11,10 +11,10 @@
 
 ## 研究工作
 
-**[超越单步最优：推测解码中的局部与分层分配](https://doi.org/10.5281/zenodo.25717691)**<br>
+**[超越单步最优：推测解码中的局部与分层分配](https://doi.org/10.5281/zenodo.25794613)**<br>
 两个验证器接受第一个词元的概率相同，在同一棵草稿树上却可能走到不同深度。PI 在候选集合内分配概率，PI-L 让同一层的分支共享尚未用掉的概率。<br>
 在 Spec-Bench 的八组目标模型与草稿模型配对中，PI-L 的解码吞吐量比 UniVer 高 1.25%–4.04%。另在三组全词表实验中，端到端吞吐量比 QuotaAccept 高 3.25%–8.61%。<br>
-[中文稿（PDF）](https://zenodo.org/records/25717691/files/PI-zh.pdf?download=1) · [英文稿（PDF）](https://zenodo.org/records/25717691/files/PI-en.pdf?download=1) · [源码和实验记录](https://zenodo.org/records/25717691/files/PI-Source.zip?download=1) · [v0.15.0 · DOI 10.5281/zenodo.25717691](https://doi.org/10.5281/zenodo.25717691)<br>
+[中文稿（PDF）](https://zenodo.org/records/25794613/files/PI-zh.pdf?download=1) · [英文稿（PDF）](https://zenodo.org/records/25794613/files/PI-en.pdf?download=1) · [源码和实验记录](https://zenodo.org/records/25794613/files/PI-Source.zip?download=1) · [v0.15.2 · DOI 10.5281/zenodo.25794613](https://doi.org/10.5281/zenodo.25794613)<br>
 [中英文研究简报](https://doi.org/10.5281/zenodo.25662664) · [选序数学证明](https://doi.org/10.5281/zenodo.25675894) · [早期预印本 v0.9.0（文件受限）](https://doi.org/10.5281/zenodo.25470467)
 
 **[循环状态束搜索中的共享检查点与分层重放](https://github.com/zonghuanfei/beam-state-sharing)**<br>

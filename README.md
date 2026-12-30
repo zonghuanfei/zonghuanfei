@@ -11,10 +11,10 @@ I work on efficient inference for large language models. **When a model explores
 
 ## Selected research
 
-**[Beyond One-Step Optimality: Local and Layerwise Allocation for Speculative Decoding](https://doi.org/10.5281/zenodo.25717691)**<br>
+**[Beyond One-Step Optimality: Local and Layerwise Allocation for Speculative Decoding](https://doi.org/10.5281/zenodo.25794613)**<br>
 Two verifiers can accept the first token equally often and still advance different distances through a draft tree. PI allocates probability within a candidate set. PI-L lets branches at the same depth share unused probability.<br>
 Across eight target–draft pairs on Spec-Bench, PI-L improved decoding throughput by 1.25–4.04% over UniVer. In three separate full-vocabulary comparisons, it improved end-to-end throughput by 3.25–8.61% over QuotaAccept.<br>
-[English PDF](https://zenodo.org/records/25717691/files/PI-en.pdf?download=1) · [中文稿（PDF）](https://zenodo.org/records/25717691/files/PI-zh.pdf?download=1) · [Code and measurements](https://zenodo.org/records/25717691/files/PI-Source.zip?download=1) · [v0.15.0 · DOI 10.5281/zenodo.25717691](https://doi.org/10.5281/zenodo.25717691)<br>
+[English PDF](https://zenodo.org/records/25794613/files/PI-en.pdf?download=1) · [中文稿（PDF）](https://zenodo.org/records/25794613/files/PI-zh.pdf?download=1) · [Code and measurements](https://zenodo.org/records/25794613/files/PI-Source.zip?download=1) · [v0.15.2 · DOI 10.5281/zenodo.25794613](https://doi.org/10.5281/zenodo.25794613)<br>
 [Bilingual research note](https://doi.org/10.5281/zenodo.25662664) · [Ordering proofs](https://doi.org/10.5281/zenodo.25675894) · [Earlier preprint v0.9.0 (restricted files)](https://doi.org/10.5281/zenodo.25470467)
 
 **[Shared Checkpoints and Hierarchical Replay for Recurrent Beam Search](https://github.com/zonghuanfei/beam-state-sharing)**<br>
